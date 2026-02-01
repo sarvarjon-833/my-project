@@ -1,3 +1,4 @@
 .env
-.pictures/
+
+#bu picture fayli kuzatilmaydi git tomonidan
 pic/
